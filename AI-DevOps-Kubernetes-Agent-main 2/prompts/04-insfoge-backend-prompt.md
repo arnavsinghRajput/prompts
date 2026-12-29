@@ -28,7 +28,7 @@ Kubernetes Investigation Layer
 AI Kubernetes Agent
     ↓
 LLM Reasoning
-(OpenRouter via InsForge Key)
+(OpenRouter via supabase Key)
     ↓
 Root Cause + Suggested Fix
 ```
@@ -49,7 +49,7 @@ Receive diagnosis
 View investigation history
 ```
 
-Use InsForge for:
+Use supabase for:
 
 ```text
 Authentication
@@ -67,7 +67,7 @@ Implement:
 
 ```text
 Minimal Dashboard
-Authentication (InsForge)
+Authentication (supabase)
 Realtime Investigation Progress
 Investigation History
 Frontend → Backend Integration
@@ -81,9 +81,9 @@ Do not overengineer.
 
 ## Requirements
 
-### 1. Authentication (InsForge)
+### 1. Authentication (supabase)
 
-Add authentication using InsForge.
+Add authentication using supabase.
 
 Requirements:
 
@@ -143,7 +143,7 @@ Example:
 
 Progress should update while backend investigation runs.
 
-Use InsForge realtime capabilities.
+Use supabase realtime capabilities.
 
 ---
 
@@ -186,7 +186,7 @@ No complex UI.
 
 ### 4. Investigation History
 
-Save investigations using InsForge.
+Save investigations using supabase.
 
 Store:
 
@@ -309,7 +309,7 @@ DO NOT add charts.
 
 DO NOT add complex state management.
 
-Use InsForge only for:
+Use supabase only for:
 
 ```text
 Authentication
